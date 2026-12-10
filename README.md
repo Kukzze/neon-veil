@@ -14,7 +14,7 @@ frost and void, grow a 4,000-node passive tree, and bring down the Gorgon. Solo 
 
 ![Kuroshio Avenue at night](docs/media/hero.jpg)
 
-**[Download the latest build](https://github.com/Kukzze/neon-veil/releases/latest)** · [Features](#features) · [Controls](#controls) · [Build from source](#build-from-source) · [Architecture](#architecture)
+**[Download the latest build](https://github.com/Kukzze/neon-veil/releases/latest)** · [Features](#features) · [Controls](#controls) · [Build from source](#build-from-source) · [Architecture](#architecture) · [Case study on kodawa.dev](https://kodawa.dev/projects/neonveil)
 
 </div>
 
